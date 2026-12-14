@@ -277,11 +277,11 @@
               <div class="icon">
                 <img src="assets/img/spanum.png" width="200" alt="">
               </div>
-              <h3>SPAN PTKIN</h3>
+              <h3>SPAN PTKIN 2027/2028</h3>
               <p>Seleksi nasional tanpa tes, berdasarkan nilai rapor dan prestasi akademik.</p>
               <p class="mb-1">
                 <strong>Status:</strong>
-                <span class="text-danger">Selesai</span> <!-- atau gunakan text-danger untuk "Tertutup" -->
+                <span class="text-danger">Belum Terbuka</span> <!-- atau gunakan text-danger untuk "Tertutup" -->
               </p>
               <!-- <a class="btn btn-success mt-2 btn-sm shake-btn" href="https://span.ptkin.ac.id/"><i
                   class="bi bi-check-circle"></i>
@@ -294,15 +294,15 @@
               <div class="icon">
                 <img src="assets/img/spanum.png" width="200" alt="">
               </div>
-              <h3>UM PTKIN</h3>
+              <h3>UM PTKIN 2027/2028</h3>
               <p>Seleksi nasional melalui ujian berbasis komputer (SSE), diselenggarakan serentak oleh Kementerian
                 Agama.</p>
               <p class="mb-1">
                 <strong>Status:</strong>
-                <span class="text-warning">Daftar Ulang</span> <!-- atau gunakan text-danger untuk "Tertutup" -->
+                <span class="text-danger">Belum Terbuka</span> <!-- atau gunakan text-danger untuk "Tertutup" -->
               </p>
-              <a class="btn btn-warning mt-2 me-2" href="https://sia.iainkendari.ac.id/login"><i class="bi bi-clipboard-check"></i>
-                Daftar Ulang</a>
+              <!-- <a class="btn btn-warning mt-2 me-2" href="https://sia.iainkendari.ac.id/login"><i class="bi bi-clipboard-check"></i>
+                Daftar Ulang</a> -->
 
 
             </div>
@@ -316,10 +316,10 @@
               <p>Seleksi penerimaan yang diselenggarakan IAIN Kendari menggunakan Tes Berbasis Komputer (CBT).</p>
               <p class="mb-1">
                 <strong>Status:</strong>
-                <span class="text-success">Terbuka</span> <!-- atau gunakan text-danger untuk "Tertutup" -->
+                <span class="text-danger">Belum Terbuka</span> <!-- atau gunakan text-danger untuk "Tertutup" -->
               </p>
-              <a class="btn btn-success mt-2" href="https://sia.iainkendari.ac.id" target="_blank"><i
-                  class="bi bi-clipboard-check"></i> Daftar Sekarang</a>
+              <!-- <a class="btn btn-success mt-2" href="https://pmb.iainkendari.ac.id" target="_blank"><i
+                  class="bi bi-clipboard-check"></i> Daftar Sekarang</a> -->
             </div>
           </div><!-- End Service Item -->
           <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
@@ -363,7 +363,8 @@
               <p>Penerimaan mahasiswa magister (S2) dengan Sistem Kuliah Reguler.</p>
               <p class="mb-1">
                 <strong>Status:</strong>
-                <span class="text-success">Terbuka</span> <!-- atau gunakan text-danger untuk "Tertutup" -->
+                <!-- <span class="text-success">Terbuka</span>  -->
+                <span class="text-danger">Belum Terbuka</span>
               </p>
               <a class="btn btn-success mt-2 btn-sm shake-btn" href="https://sia.iainkendari.ac.id" target="_blank"><i
                   class="bi bi-clipboard-check"></i> Informasi dan Pendaftaran</a>
@@ -380,7 +381,7 @@
                 <strong>Status:</strong>
                 <span class="text-success">Terbuka</span> <!-- atau gunakan text-danger untuk "Tertutup" -->
               </p>
-              <a class="btn btn-success mt-2 btn-sm shake-btn" href="https://sia.iainkendari.ac.id" target="_blank"><i
+              <a class="btn btn-success mt-2 btn-sm shake-btn" href="https://pmb.iainkendari.ac.id" target="_blank"><i
                   class="bi bi-clipboard-check"></i> Informasi dan Pendaftaran</a>
             </div>
           </div><!-- End Service Item -->
